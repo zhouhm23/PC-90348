@@ -1,0 +1,72 @@
+{
+  "checks": {
+    "initial_position_fixed_protocol": true,
+    "velocity_matches_submitted_launch": true,
+    "attitude_matches_submitted_quaternion": true,
+    "spin_matches_submitted_zero": true
+  },
+  "first_frame_world_position_m": [
+    0.0,
+    0.0,
+    1.5
+  ],
+  "first_frame_world_velocity_m_s": [
+    36.50802434549198,
+    1.0307894899246119e-16,
+    16.345157031639825
+  ],
+  "first_frame_speed_m_s": 40.0,
+  "first_frame_velocity_elevation_deg": 24.11873512165457,
+  "first_frame_public_body_to_world_matrix": [
+    [
+      0.8163129583077785,
+      0.02751995120151328,
+      -0.5769539031713624
+    ],
+    [
+      2.2810540328537805e-18,
+      0.9988643544737379,
+      0.04764453128915543
+    ],
+    [
+      0.5776098632284627,
+      -0.03889284828383798,
+      0.8153859161486463
+    ]
+  ],
+  "geometry_center_of_mass_m": [
+    0.13074574389358276,
+    4.838671135807241e-18,
+    -0.00040956316560631316
+  ],
+  "aerodynamic_frame_center_of_mass_m": [
+    -1.110946908456548e-16,
+    1.8875311551446202e-18,
+    -4.025984110675529e-20
+  ],
+  "source_coordinate_shift_m": [
+    0.13074574389358276,
+    4.838671135807241e-18,
+    -0.00040956316560631316
+  ],
+  "source_to_aerodynamic_rotation_matrix": [
+    [
+      1.0,
+      -3.152289543396311e-16,
+      2.928011167330675e-17
+    ],
+    [
+      3.152289543396311e-16,
+      1.0,
+      1.5593901589867126e-16
+    ],
+    [
+      -2.92801116733068e-17,
+      -1.5593901589867126e-16,
+      1.0
+    ]
+  ],
+  "geometry_recenter_rule": "subtract evaluator-recomputed complete material center of mass before body-to-world rotation",
+  "position_source": "fixed protocol world position; JSON contract has no initial position field",
+  "angle_source": "verified submission launch.elevation_deg and launch.attitude_quaternion_wxyz"
+}

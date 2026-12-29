@@ -1,0 +1,61 @@
+{
+  "schema": "paper-airplanes:ranking-v1",
+  "ranking_seed": "openphysics-paper-airplane/ranking-v1",
+  "ranking_draws": 10,
+  "source_sha256": "8e3dd367a702380852da6b9cbdec0ecae2f1d56d841b9614c550c33d95ccbf70",
+  "status": "ranked",
+  "distances_m": [
+    93.7673523653317,
+    96.00221707598416,
+    92.75060676239224,
+    87.86332304999755,
+    95.21463707784051,
+    79.93789110797337,
+    28.8823530575669,
+    92.97851620578042,
+    89.56843409346664,
+    89.84410586991115
+  ],
+  "mean_m": 84.68094366662447,
+  "model_validity": {
+    "version": "paper-v1.0-validity-1",
+    "outside_validity_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "high_alpha_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "spanwise_flow_fractions": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_outside_validity_fraction": 0.0,
+    "advisory": "Advisory only: reported for information. It never holds, unranks or changes a score. Shape eligibility (tools/shape_guard.py) is the only hold mechanism."
+  }
+}

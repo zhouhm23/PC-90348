@@ -1,0 +1,37 @@
+{
+  "status": "completed-exploratory-flight",
+  "returncode": 0,
+  "distance_m": 73.54463545361241,
+  "flight_time_s": 13.27812453620236,
+  "reason": null,
+  "tilt_deg": 0.0,
+  "total_wall_s": 303.5939999999973,
+  "native_execute_wall_s": 301.54699999999866,
+  "input_and_staging_wall_s": 2.0469999999986612,
+  "session_startup_wall_s": 6.75,
+  "session_flight_number": 1,
+  "timings": {
+    "compile_wall_s": 6.063000000001921,
+    "integration_wall_s": 286.0939999999973,
+    "nfev": 16358,
+    "accepted_steps": 2723,
+    "engine_wall_s": 299.42199999999866,
+    "engine_reported_calls": 16358,
+    "driver_wall_s": 290.390999999996
+  },
+  "actual_release_checks": {
+    "initial_position_fixed_protocol": true,
+    "velocity_matches_submitted_launch": true,
+    "attitude_matches_submitted_quaternion": true,
+    "spin_matches_submitted_zero": true
+  },
+  "all_release_checks_pass": true,
+  "compiled_function_sha256": "ee90fc62be26a074c8022ab1a0fb8ec030223e81a817b6344e6032295c03656e",
+  "scope": "Research warm replay; original native verification, integration and contact checks; no badge or ensemble score claim",
+  "adapter": {
+    "before": "anchor=np.min(np.concatenate(projected),axis=0);grid=1e-9",
+    "after": "anchor=np.zeros(2);grid=1e-9",
+    "simplification_m": 8e-09,
+    "scope": "Diagnostic only. No forces averaged."
+  }
+}

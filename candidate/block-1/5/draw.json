@@ -1,0 +1,28 @@
+{
+  "protocol": "gaussian-5-v1",
+  "seed": "openphysics-paper-airplane/ranking-v1/block-1",
+  "base_sha256": "8e3dd367a702380852da6b9cbdec0ecae2f1d56d841b9614c550c33d95ccbf70",
+  "noise": {
+    "trial": 5,
+    "roll_deg": 1.9725198340464092,
+    "nose_deg": -1.534286468042715,
+    "throw_deg": 0.302468479842824,
+    "throw_redraws": 0
+  },
+  "launch": {
+    "speed_m_s": 40.0,
+    "elevation_deg": 25.982468479842822,
+    "attitude_quaternion_wxyz": [
+      0.9656115322527684,
+      0.016623179403865873,
+      -0.25941876195339403,
+      0.0044659415061244255
+    ],
+    "angular_velocity_body_rad_s": [
+      0,
+      0,
+      0
+    ]
+  },
+  "protocol_sha256": "d864db5b06d57dc66a246a56648dec75cb4efb033b2317f714095093b36128cc"
+}

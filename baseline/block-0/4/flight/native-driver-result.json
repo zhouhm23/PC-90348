@@ -1,0 +1,147 @@
+{
+  "status": "frozen-A4-numerical-trial",
+  "shape": "verified-multiwing-geometry",
+  "outcome": "detected-first-thickness-envelope-contact",
+  "paper": {
+    "areal_density_kg_m2": 0.08,
+    "thickness_m": 0.00011,
+    "width_m": 0.21,
+    "height_m": 0.297,
+    "selected_product_candidate": "Navigator Universal 80gsm"
+  },
+  "material_properties": {
+    "material_area_m2": 0.044174002383,
+    "mass_kg": 0.0035339201906399997,
+    "center_m": [
+      -1.110946908456548e-16,
+      1.8875311551446202e-18,
+      -4.025984110675529e-20
+    ],
+    "inertia_about_center_kg_m2": [
+      [
+        4.371256516307473e-06,
+        -2.163904482438721e-21,
+        4.300041734713918e-08
+      ],
+      [
+        -2.163904482438721e-21,
+        6.560701884974101e-06,
+        7.134432783269864e-24
+      ],
+      [
+        4.300041734713918e-08,
+        7.134432783269864e-24,
+        1.0897986574182808e-05
+      ]
+    ],
+    "max_squared_edge_metric_relative_error": 1.6400421003782932e-13
+  },
+  "crease_geometry": "full verified material; exact unique planar surface unions split into actual span strips",
+  "release": {
+    "com_height_m": 1.5,
+    "speed_m_s": 40.0,
+    "elevation_deg": 26.974980892632374,
+    "attitude_quaternion_wxyz": [
+      0.9624423309699786,
+      -0.01944247691071008,
+      -0.27073388796680775,
+      -0.005469145730982794
+    ],
+    "angular_velocity_body_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "velocity_world_m_s": [
+      35.64818725437429,
+      0.0,
+      18.144055375716476
+    ],
+    "velocity_ned_m_s": [
+      35.64818725437429,
+      0.0,
+      -18.144055375716476
+    ],
+    "velocity_asb_body_m_s": [
+      39.87955344714051,
+      -0.12526930814248816,
+      3.0992780541766685
+    ],
+    "asb_body_to_ned_quaternion_xyzw": [
+      -0.01944247691071008,
+      0.27073388796680775,
+      0.005469145730982794,
+      0.9624423309699786
+    ],
+    "initial_attack_angle_asb_deg": 4.443864623776264
+  },
+  "simulated_time_s": 14.98498178655769,
+  "distance_so_far_m": 82.80742579683637,
+  "completed_flight_time_s": 14.98498178655769,
+  "horizontal_displacement_m": 82.80742579683637,
+  "first_contact_check": {
+    "status": "clear-prefix",
+    "scope": "stored RK45 dense polynomial with outward-rounded Bernstein bounds",
+    "exact_ODE_enclosure": false,
+    "event_time_tolerance_s": 1e-10,
+    "checked_intervals": 3060,
+    "subdivisions": 16,
+    "fast_radius_exclusions": 3044,
+    "vertex_exclusions": 16,
+    "event_time_bracket_s": [
+      14.98498178645769,
+      14.98498178665769
+    ],
+    "prefix_end_s": 14.98498178645769,
+    "reason": "all checked polynomial vertex gaps strictly positive before the event bracket"
+  },
+  "scipy_message": "A termination event occurred.",
+  "final_state": {
+    "x_e": 71.93995133212667,
+    "y_e": 41.00869626591179,
+    "z_e": -0.025327686850166113,
+    "u_b": 5.023375012253943,
+    "v_b": 1.6433188219316237,
+    "w_b": 0.29224834729757543,
+    "qx": 0.15104938250977365,
+    "qy": 0.09031891749247463,
+    "qz": 0.7359531710951147,
+    "qw": 0.6537579881422858,
+    "p": 0.04788505909189487,
+    "q": 0.0967587931280461,
+    "r": 0.2879245055606677
+  },
+  "max_step_s": 0.005,
+  "rtol": 1e-07,
+  "method": "RK45",
+  "diagnostics": {
+    "calls": 18380,
+    "maximum_abs_alpha_deg": 7.321003500696051,
+    "maximum_abs_beta_deg": 20.362622206557877,
+    "minimum_speed_m_s": 2.5392096319178683
+  },
+  "quaternion_norm_error": 4.089761862502428e-11,
+  "sampled_energy_initial_J": 2.87912003016831,
+  "sampled_energy_final_J": 0.05038882172427969,
+  "sampled_energy_increase_over_initial_J": 0.0,
+  "aerodynamic_model": "AeroBuildup whole-airplane induced-drag path; paper rectangle via Kulfan/NeuralFoil",
+  "aero_path": "whole-airplane",
+  "physical_aerodynamic_validation": "not established; static audit includes failed broadside symmetry",
+  "wall_seconds": 335.31299999999464,
+  "packages": {
+    "aerosandbox": "4.2.10",
+    "neuralfoil": "0.3.3",
+    "numpy": "2.3.5",
+    "scipy": "1.15.3"
+  },
+  "hashes": {
+    "driver": "3b5df2cf6c5a1b83e1a90d76a04240af7d2242531d6637753f37970627deacd7",
+    "reference_shapes": "a51690be0390c7adc0780eea4c7b9c874a101fdd0772fd57b80d3ba8754cb8d6",
+    "launch_rules": "e35f6caa22f52c2c671c5178223186a97c89c6e680d7cddf201d3a53d61092a6",
+    "dense_touchdown": "1fe53349122d31cf1370fc9ac9755a591563cf96715a7c1cb1be4aa0b9804c89",
+    "paper_mass_properties": "cba90f29ddf8faae9eff8135229d006f00d6bdafc2968981d355cabb6865aed0",
+    "kinematics_adapter": "ccad0d71c8dbb073a0857f73b32e5a74939dc966d5b4acdfca1dd2a450d8bd2e",
+    "aerodynamics": "9706a0dbc3628f6ffa57f423c5dae45dec141034cd5e03446e68b2b67988d382",
+    "trajectory": "f608e779f361a992a592d721d907f5ed686f7b5c97f4b9b3ef0d87eed9a772f7"
+  }
+}

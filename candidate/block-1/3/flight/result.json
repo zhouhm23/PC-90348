@@ -1,0 +1,690 @@
+{
+  "schema": "openphysics:paper-flight-receipt-v0",
+  "model": "a4-paper-v1.0-stack-drag-100s-350k",
+  "model_id": "a4-paper-v1.0-stack-drag-100s-350k",
+  "official_score": false,
+  "flight_score": null,
+  "solver": {
+    "method": "RK45",
+    "max_step_s": 0.005,
+    "rtol": 1e-07,
+    "atol": 1e-09,
+    "maximum_flight_time_s": 100.0
+  },
+  "source_sha256": {
+    "paper-a4\\flight_runner\\run.py": "ed6e636c7dcfed706d98256ee763834ea9bcc1ac724821607f3984207bf27580",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_adapter.py": "03827d87e0d88d1c17a9d5b4f34869d91f9864309f218022a7a06a5869fae50c",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\section_angle.py": "da26a5135d5a7f8ada060d1fd313459c715522a30ddb346606f2010a9231b2ee",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\trim_v6.py": "23f310f74dea7d1e04c6363604c2f1b9da7ec6b713cfaa37fdc1194afd3675ef",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\stack_drag.py": "ac1acd8c745fbb8163bb34c3f650e958376a0eaaf4cc734d7131a50f12462444",
+    "paper-a4\\submission\\verify_submission.py": "492cb8a3f5eb3f91b0d06a52a2aa412bccdde2ca270b268f2f590cc63b582f57",
+    "paper-a4\\submission\\fold_collisions.py": "8f2440a5bc48c202e25abb86438498bb9c563769ec5c3dfd5240655c023e884d",
+    "paper-a4\\fold-sequence\\replay_dart.py": "cbba1f8ecb817c6ab427cb257c4fc314f02aff53b02d054a20c9d7e648a2d941",
+    "paper-a4\\validate_material.py": "ffa43b87213fc97ca22333830196e9ca22faff0ee0495e58560b75d90cfb288d",
+    "paper-a4\\launch_rules.py": "e35f6caa22f52c2c671c5178223186a97c89c6e680d7cddf201d3a53d61092a6",
+    "paper_mass_controls.py": "cba90f29ddf8faae9eff8135229d006f00d6bdafc2968981d355cabb6865aed0",
+    "paper-a4\\run_frozen_paper.py": "3b5df2cf6c5a1b83e1a90d76a04240af7d2242531d6637753f37970627deacd7",
+    "paper-a4\\dense_touchdown.py": "1fe53349122d31cf1370fc9ac9755a591563cf96715a7c1cb1be4aa0b9804c89",
+    "paper-a4\\reference_shapes.py": "a51690be0390c7adc0780eea4c7b9c874a101fdd0772fd57b80d3ba8754cb8d6",
+    "run_uniform_glider3d.py": "ccad0d71c8dbb073a0857f73b32e5a74939dc966d5b4acdfca1dd2a450d8bd2e",
+    "run_glider3d.py": "309c1ead1c4b8032a1a27ceed07048d5360e1fd5d918f09ac886057da2ac789a",
+    "material_geometry.py": "24ed67b20ec926634af9c49695058b3dfe289dad1986c43ac092c767e6c1674a",
+    "round2\\general-flight-pilot\\pilot.py": "b389baa2d3033c491d834ae36800331a14377843db21aa412ec2066c9f0d5aa8",
+    "round2\\general-flight-pilot\\run_submission.py": "3b882b650b56daa859db8f43237aef1d07c64137708dde93476cb320af9d9b9f",
+    "round2\\multisection-pilot\\surfaces.py": "b1b4f06ee0c0948816596cc3553eaa3f257595ee6efc1f07407c79e9dbc30605",
+    "round2\\multiwing-asb\\adapter.py": "0cf33648cc25b7c7970cb54ec0aaf87ecb899f000d7999aebe0d7d2030e0e296",
+    "round2\\multiwing-asb\\compiled-experiment\\compiled_local.py": "a858e77dc3b273315750c56dad3c89f1568c5225706243d8088d85524b735425",
+    "round2\\multiwing-asb\\compiled-experiment\\partition-repair-v4\\canonical_surfaces.py": "7db0075ea17da7cc275984533a4fda2592174663a6f0307ea185c812ac6f808e",
+    "round2\\multiwing-asb\\compiled-experiment\\partition-repair-v4\\chained_model.py": "1cab9f4a4b0a6faf07018586e19e0505ca908e3b48e4c885c660f4e9ce1c51c4",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\unified_cli.py": "9706a0dbc3628f6ffa57f423c5dae45dec141034cd5e03446e68b2b67988d382",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\connected_model.py": "164f70cbd0196ebf360c75e549f90229597218d820fcbd0ad10fc3c6dc277f44",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\symmetric_airfoil.py": "016b5420c1c2fb38f92d9237686fe1ad0e43bc4254b02ec529a048e50ace6731"
+  },
+  "name": "Gull g02",
+  "status": "completed-exploratory-flight",
+  "geometry_valid": true,
+  "input_verification": {
+    "status": "input-replay-verified",
+    "submission_sha256": "2b6d533aae2c9d7f6ef08c1a7239cf8135c4a20302266929238f047d28313223",
+    "evaluator_geometry_sha256": "38e23b8e4f77a16e07b0bf30dc91226a14aedd5eaf6c15e22fce94c5d993e56c"
+  },
+  "launch": {
+    "speed_m_s": 40.0,
+    "elevation_deg": 24.974951081931213,
+    "attitude_quaternion_wxyz": [
+      0.9678672890367622,
+      0.01597409412469344,
+      -0.250919486911441,
+      0.004141282123122667
+    ],
+    "angular_velocity_body_rad_s": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "velocity_world_m_s": [
+      36.259698529838275,
+      0.0,
+      16.8888798481499
+    ],
+    "velocity_ned_m_s": [
+      36.259698529838275,
+      0.0,
+      -16.8888798481499
+    ],
+    "velocity_asb_body_m_s": [
+      39.89798276817229,
+      0.09421429730574055,
+      2.853435595349948
+    ],
+    "asb_body_to_ned_quaternion_xyzw": [
+      0.01597409412469344,
+      0.250919486911441,
+      -0.004141282123122667,
+      0.9678672890367622
+    ],
+    "initial_attack_angle_asb_deg": 4.0907312822854855
+  },
+  "material_properties": {
+    "material_area_m2": 0.044174002383,
+    "mass_kg": 0.0035339201906399997,
+    "center_m": [
+      -1.0534221494426166e-16,
+      -7.640007056537748e-19,
+      6.553927622029931e-20
+    ],
+    "inertia_about_center_kg_m2": [
+      [
+        4.371347823203104e-06,
+        -1.14481796777339e-21,
+        4.1077613218799355e-08
+      ],
+      [
+        -1.14481796777339e-21,
+        6.5608244421164334e-06,
+        2.321275593976934e-23
+      ],
+      [
+        4.1077613218799355e-08,
+        2.321275593976934e-23,
+        1.0897955323936107e-05
+      ]
+    ],
+    "max_squared_edge_metric_relative_error": 1.644792403348252e-13
+  },
+  "submitted_material_properties": {
+    "material_area_m2": 0.044174002383,
+    "mass_kg": 0.0035339201906399997,
+    "center_m": [
+      0.13074574389358276,
+      5.138279255671466e-18,
+      -0.0003836765643035731
+    ],
+    "inertia_about_center_kg_m2": [
+      [
+        4.371347823203104e-06,
+        1.7381593356895302e-22,
+        4.107761321879895e-08
+      ],
+      [
+        1.7381593356895302e-22,
+        6.560824442116347e-06,
+        -6.665723548666283e-22
+      ],
+      [
+        4.107761321879895e-08,
+        -6.665723548666283e-22,
+        1.0897955323936021e-05
+      ]
+    ],
+    "max_squared_edge_metric_relative_error": 1.8454927038288706e-13
+  },
+  "adapter": "verified-unified-material-surfaces",
+  "adapter_matching": {
+    "matched_adapters": [],
+    "identity_source": "evaluator replay, no name/template selection",
+    "coordinate_registration": {
+      "kind": "rigid-frame-registration",
+      "submitted_to_flight_rotation_matrix": [
+        [
+          1.0,
+          -5.426091636223007e-17,
+          4.7329814619677166e-17
+        ],
+        [
+          5.4260916362230065e-17,
+          1.0,
+          1.58361937820571e-16
+        ],
+        [
+          -4.732981461967717e-17,
+          -1.58361937820571e-16,
+          1.0
+        ]
+      ],
+      "source_coordinate_origin_m": [
+        0.13074574389358276,
+        5.138279255671466e-18,
+        -0.0003836765643035731
+      ],
+      "submitted_to_flight_translation_m": [
+        -0.13074574389358276,
+        -1.2171903365579259e-17,
+        0.0003836765643035793
+      ],
+      "flight_geometry_frame": "complete evaluator material and aerodynamic surfaces share one intrinsic frame"
+    }
+  },
+  "flight": {
+    "status": "frozen-A4-numerical-trial",
+    "shape": "verified-multiwing-geometry",
+    "outcome": "detected-first-thickness-envelope-contact",
+    "paper": {
+      "areal_density_kg_m2": 0.08,
+      "thickness_m": 0.00011,
+      "width_m": 0.21,
+      "height_m": 0.297,
+      "selected_product_candidate": "Navigator Universal 80gsm"
+    },
+    "material_properties": {
+      "material_area_m2": 0.044174002383,
+      "mass_kg": 0.0035339201906399997,
+      "center_m": [
+        -1.0534221494426166e-16,
+        -7.640007056537748e-19,
+        6.553927622029931e-20
+      ],
+      "inertia_about_center_kg_m2": [
+        [
+          4.371347823203104e-06,
+          -1.14481796777339e-21,
+          4.1077613218799355e-08
+        ],
+        [
+          -1.14481796777339e-21,
+          6.5608244421164334e-06,
+          2.321275593976934e-23
+        ],
+        [
+          4.1077613218799355e-08,
+          2.321275593976934e-23,
+          1.0897955323936107e-05
+        ]
+      ],
+      "max_squared_edge_metric_relative_error": 1.644792403348252e-13
+    },
+    "crease_geometry": "full verified material; exact unique planar surface unions split into actual span strips",
+    "release": {
+      "com_height_m": 1.5,
+      "speed_m_s": 40.0,
+      "elevation_deg": 24.974951081931213,
+      "attitude_quaternion_wxyz": [
+        0.9678672890367622,
+        0.01597409412469337,
+        -0.25091948691144095,
+        0.004141282123122622
+      ],
+      "angular_velocity_body_rad_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "velocity_world_m_s": [
+        36.259698529838275,
+        0.0,
+        16.8888798481499
+      ],
+      "velocity_ned_m_s": [
+        36.259698529838275,
+        0.0,
+        -16.8888798481499
+      ],
+      "velocity_asb_body_m_s": [
+        39.89798276817229,
+        0.09421429730573788,
+        2.8534355953499446
+      ],
+      "asb_body_to_ned_quaternion_xyzw": [
+        0.01597409412469337,
+        0.25091948691144095,
+        -0.004141282123122623,
+        0.9678672890367622
+      ],
+      "initial_attack_angle_asb_deg": 4.09073128228548
+    },
+    "simulated_time_s": 15.064005878973768,
+    "distance_so_far_m": 92.97851620578042,
+    "completed_flight_time_s": 15.064005878973768,
+    "horizontal_displacement_m": 92.97851620578042,
+    "first_contact_check": {
+      "status": "clear-prefix",
+      "scope": "stored RK45 dense polynomial with outward-rounded Bernstein bounds",
+      "exact_ODE_enclosure": false,
+      "event_time_tolerance_s": 1e-10,
+      "checked_intervals": 3075,
+      "subdivisions": 21,
+      "fast_radius_exclusions": 3054,
+      "vertex_exclusions": 21,
+      "event_time_bracket_s": [
+        15.064005878873768,
+        15.064005879073768
+      ],
+      "prefix_end_s": 15.064005878873768,
+      "reason": "all checked polynomial vertex gaps strictly positive before the event bracket"
+    },
+    "scipy_message": "A termination event occurred.",
+    "final_state": {
+      "x_e": 87.94086520629901,
+      "y_e": -30.18954624693989,
+      "z_e": -0.010514414035338988,
+      "u_b": 4.746254354785899,
+      "v_b": -1.510234104056413,
+      "w_b": 0.3034529330931231,
+      "qx": -0.06562058492005635,
+      "qy": -0.07052694433158674,
+      "qz": 0.011220078945441627,
+      "qw": 0.9952858879282714,
+      "p": 0.007844919442590446,
+      "q": -0.016417296211003445,
+      "r": 0.04952663253415295
+    },
+    "max_step_s": 0.005,
+    "rtol": 1e-07,
+    "method": "RK45",
+    "diagnostics": {
+      "calls": 18476,
+      "maximum_abs_alpha_deg": 6.828649696076302,
+      "maximum_abs_beta_deg": 19.63579866381219,
+      "minimum_speed_m_s": 2.693404515497404
+    },
+    "quaternion_norm_error": 4.1039505127571374e-11,
+    "sampled_energy_initial_J": 2.879120030168309,
+    "sampled_energy_final_J": 0.04436139139640745,
+    "sampled_energy_increase_over_initial_J": 0.0,
+    "aerodynamic_model": "AeroBuildup whole-airplane induced-drag path; paper rectangle via Kulfan/NeuralFoil",
+    "aero_path": "whole-airplane",
+    "physical_aerodynamic_validation": "not established; static audit includes failed broadside symmetry",
+    "wall_seconds": 455.28199999999924,
+    "packages": {
+      "aerosandbox": "4.2.10",
+      "neuralfoil": "0.3.3",
+      "numpy": "2.3.5",
+      "scipy": "1.15.3"
+    },
+    "hashes": {
+      "driver": "3b5df2cf6c5a1b83e1a90d76a04240af7d2242531d6637753f37970627deacd7",
+      "reference_shapes": "a51690be0390c7adc0780eea4c7b9c874a101fdd0772fd57b80d3ba8754cb8d6",
+      "launch_rules": "e35f6caa22f52c2c671c5178223186a97c89c6e680d7cddf201d3a53d61092a6",
+      "dense_touchdown": "1fe53349122d31cf1370fc9ac9755a591563cf96715a7c1cb1be4aa0b9804c89",
+      "paper_mass_properties": "cba90f29ddf8faae9eff8135229d006f00d6bdafc2968981d355cabb6865aed0",
+      "kinematics_adapter": "ccad0d71c8dbb073a0857f73b32e5a74939dc966d5b4acdfca1dd2a450d8bd2e",
+      "aerodynamics": "9706a0dbc3628f6ffa57f423c5dae45dec141034cd5e03446e68b2b67988d382",
+      "trajectory": "2ef0714c79451ea0c0e47e0775d8a5e3b48c80f3a18bf131cd852586acf55390"
+    }
+  },
+  "initial_state_audit": {
+    "checks": {
+      "initial_position_fixed_protocol": true,
+      "velocity_matches_submitted_launch": true,
+      "attitude_matches_submitted_quaternion": true,
+      "spin_matches_submitted_zero": true
+    },
+    "first_frame_world_position_m": [
+      0.0,
+      0.0,
+      1.5
+    ],
+    "first_frame_world_velocity_m_s": [
+      36.259698529838275,
+      7.446735358579831e-17,
+      16.8888798481499
+    ],
+    "first_frame_speed_m_s": 40.0,
+    "first_frame_velocity_elevation_deg": 24.974951081931216,
+    "first_frame_public_body_to_world_matrix": [
+      [
+        0.8740445217409518,
+        -0.016032846006572572,
+        -0.4855812206660801
+      ],
+      [
+        4.097228759103837e-18,
+        0.9994553561985443,
+        -0.03299986312154915
+      ],
+      [
+        0.48584583358780675,
+        0.028843349579591296,
+        0.8735684788099893
+      ]
+    ],
+    "geometry_center_of_mass_m": [
+      0.13074574389358276,
+      5.138279255671466e-18,
+      -0.0003836765643035731
+    ],
+    "aerodynamic_frame_center_of_mass_m": [
+      -1.0534221494426166e-16,
+      -7.640007056537748e-19,
+      6.553927622029931e-20
+    ],
+    "source_coordinate_shift_m": [
+      0.13074574389358276,
+      5.138279255671466e-18,
+      -0.0003836765643035731
+    ],
+    "source_to_aerodynamic_rotation_matrix": [
+      [
+        1.0,
+        -5.426091636223007e-17,
+        4.7329814619677166e-17
+      ],
+      [
+        5.4260916362230065e-17,
+        1.0,
+        1.58361937820571e-16
+      ],
+      [
+        -4.732981461967717e-17,
+        -1.58361937820571e-16,
+        1.0
+      ]
+    ],
+    "geometry_recenter_rule": "subtract evaluator-recomputed complete material center of mass before body-to-world rotation",
+    "position_source": "fixed protocol world position; JSON contract has no initial position field",
+    "angle_source": "verified submission launch.elevation_deg and launch.attitude_quaternion_wxyz"
+  },
+  "distance_m": 92.97851620578042,
+  "flight_time_s": 15.064005878973768,
+  "compiled_function_sha256": "153b911c6bfe0946c5fe6df9bfdb0b4e64ff676000c4dd4ea68b41d70afc9ced",
+  "engine_source_sha256": {
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\unified_cli.py": "9706a0dbc3628f6ffa57f423c5dae45dec141034cd5e03446e68b2b67988d382",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_adapter.py": "03827d87e0d88d1c17a9d5b4f34869d91f9864309f218022a7a06a5869fae50c",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\section_angle.py": "da26a5135d5a7f8ada060d1fd313459c715522a30ddb346606f2010a9231b2ee",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\trim_v6.py": "23f310f74dea7d1e04c6363604c2f1b9da7ec6b713cfaa37fdc1194afd3675ef",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\integrated_air\\flight_sources\\stack_drag.py": "ac1acd8c745fbb8163bb34c3f650e958376a0eaaf4cc734d7131a50f12462444",
+    "round2\\multiwing-asb\\adapter.py": "0cf33648cc25b7c7970cb54ec0aaf87ecb899f000d7999aebe0d7d2030e0e296",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\connected_model.py": "164f70cbd0196ebf360c75e549f90229597218d820fcbd0ad10fc3c6dc277f44",
+    "round2\\multiwing-asb\\compiled-experiment\\unified-connected-symmetric\\symmetric_airfoil.py": "016b5420c1c2fb38f92d9237686fe1ad0e43bc4254b02ec529a048e50ace6731",
+    "round2\\multiwing-asb\\compiled-experiment\\partition-repair-v4\\chained_model.py": "1cab9f4a4b0a6faf07018586e19e0505ca908e3b48e4c885c660f4e9ce1c51c4",
+    "round2\\multiwing-asb\\compiled-experiment\\partition-repair-v4\\canonical_surfaces.py": "7db0075ea17da7cc275984533a4fda2592174663a6f0307ea185c812ac6f808e",
+    "round2\\multiwing-asb\\compiled-experiment\\compiled_local.py": "a858e77dc3b273315750c56dad3c89f1568c5225706243d8088d85524b735425",
+    "external/aero_buildup.py": "fe1f210d4bfebca620a3341e2255b8759c78e61631ece62d4873ec91d51c2982",
+    "round2\\multisection-pilot\\surfaces.py": "b1b4f06ee0c0948816596cc3553eaa3f257595ee6efc1f07407c79e9dbc30605",
+    "round2\\general-flight-pilot\\run_submission.py": "3b882b650b56daa859db8f43237aef1d07c64137708dde93476cb320af9d9b9f",
+    "paper-a4\\run_frozen_paper.py": "3b5df2cf6c5a1b83e1a90d76a04240af7d2242531d6637753f37970627deacd7",
+    "paper-a4\\dense_touchdown.py": "1fe53349122d31cf1370fc9ac9755a591563cf96715a7c1cb1be4aa0b9804c89"
+  },
+  "engine_diagnostics": {
+    "mode": "ASB local induced drag, UV-connected wing continuation, symmetric Kulfan paper, v1.0 spanwise friction and stack-edge drag, precompiled",
+    "calls": 18476,
+    "wall_seconds": 467.3600000000006,
+    "canonical_surface_definition": {
+      "plane_normal_component_decimal_places": 10,
+      "relative_plane_grid_m": 1e-09,
+      "numerical_hole_removal_inradius_m": 5e-09,
+      "boundary_simplification_m": 1e-09,
+      "polygon_union": "GEOS fixed precision union and topology-preserving simplification",
+      "geometry_claim": "aerodynamic surface approximation within declared nanometre grid; no exact geometry claim"
+    },
+    "cross_plane_connection": {
+      "joined_cross_plane_pairs": [
+        {
+          "planes": [
+            1,
+            0
+          ],
+          "crease_coverage_fraction": 0.9999999991282957,
+          "parts": [
+            2,
+            0
+          ]
+        },
+        {
+          "planes": [
+            2,
+            0
+          ],
+          "crease_coverage_fraction": 0.9999999991282957,
+          "parts": [
+            5,
+            0
+          ]
+        }
+      ],
+      "join_tolerance_m": 2e-08,
+      "material_adjacency": "shared original UV crease covering the common 3D chord",
+      "branch_nodes": 1,
+      "branch_rule": "unique minimum-turning pairing of outward span tangents; ambiguous ties unresolved",
+      "branch_matching_reports": [
+        {
+          "node": 5,
+          "degree": 3,
+          "pairs": [
+            [
+              2,
+              5
+            ]
+          ],
+          "unpaired": [
+            0
+          ],
+          "turning_cost": 3.364481186896029e-05,
+          "second_best_cost": 0.995898487360132
+        }
+      ],
+      "records": [
+        {
+          "parts": [
+            1,
+            0
+          ],
+          "planes": [
+            0
+          ],
+          "sections": 2,
+          "area_m2": 0.0015803787595371091
+        },
+        {
+          "parts": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "planes": [
+            1,
+            2
+          ],
+          "sections": 4,
+          "area_m2": 0.018984530242911534
+        }
+      ]
+    },
+    "symmetric_airfoil_definition": {
+      "method": "upstream Kulfan fit in original centerline, no coordinate normalization or LEM, exact mirrored weights",
+      "profiles": [
+        {
+          "profile_sha256": "6a327f8cc1de8a7bf7b352b0639319c71ad15206c8363ec7c7b3d3de99ddbcb6",
+          "zero_tip": true,
+          "old_coordinate_normalizer_rotation_deg": 0.6302281562617439,
+          "upper_weights": [
+            0.08787985466428119,
+            -0.059767418760803354,
+            0.14204607591894317,
+            -0.1316012066369431,
+            0.14754622948766438,
+            -0.0776522216232425,
+            0.055895829336075134,
+            -0.005591789406683579
+          ],
+          "lower_weights": [
+            -0.08787985466428119,
+            0.059767418760803354,
+            -0.14204607591894317,
+            0.1316012066369431,
+            -0.14754622948766438,
+            0.0776522216232425,
+            -0.055895829336075134,
+            0.005591789406683579
+          ],
+          "leading_edge_weight": 0.0,
+          "TE_thickness": 0.02217551674432691
+        },
+        {
+          "profile_sha256": "d38dcc7dd792b92f3b6ef4c8fc888be7243926d05999499b750657f6060fb134",
+          "zero_tip": false,
+          "old_coordinate_normalizer_rotation_deg": 0.01979558392105829,
+          "upper_weights": [
+            0.0027602114088436103,
+            -0.0018772301316487665,
+            0.004461513970758679,
+            -0.004133451897076446,
+            0.0046342678594487804,
+            -0.0024389724910826825,
+            0.0017556276854303744,
+            -0.00017563207148147322
+          ],
+          "lower_weights": [
+            -0.0027602114088436103,
+            0.0018772301316487665,
+            -0.004461513970758679,
+            0.004133451897076446,
+            -0.0046342678594487804,
+            0.0024389724910826825,
+            -0.0017556276854303744,
+            0.00017563207148147322
+          ],
+          "leading_edge_weight": 0.0,
+          "TE_thickness": 0.0006965090525982861
+        },
+        {
+          "profile_sha256": "afd1521267b15779f5bac18d4e1042d7f6c5b887ac76052a35285289e89ce360",
+          "zero_tip": false,
+          "old_coordinate_normalizer_rotation_deg": 0.019810386811892473,
+          "upper_weights": [
+            0.0027622754606837843,
+            -0.001878633901046734,
+            0.00446485023554325,
+            -0.004136542841113229,
+            0.0046377333074476244,
+            -0.0024407963244464015,
+            0.0017569405220280243,
+            -0.00017576340696511949
+          ],
+          "lower_weights": [
+            -0.0027622754606837843,
+            0.001878633901046734,
+            -0.00446485023554325,
+            0.004136542841113229,
+            -0.0046377333074476244,
+            0.0024407963244464015,
+            -0.0017569405220280243,
+            0.00017576340696511949
+          ],
+          "leading_edge_weight": 0.0,
+          "TE_thickness": 0.0006970298934248657
+        },
+        {
+          "profile_sha256": "803c7d227c4942146990344c6b25d244116359f239884f52b4775bc9eba6e45e",
+          "zero_tip": false,
+          "old_coordinate_normalizer_rotation_deg": 0.051644102618337434,
+          "upper_weights": [
+            0.007201034066367863,
+            -0.004897450276853375,
+            0.011639512099716007,
+            -0.01078364063968941,
+            0.012090204620429874,
+            -0.006362963336412867,
+            0.0045802052444740525,
+            -0.00045820132683773633
+          ],
+          "lower_weights": [
+            -0.007201034066367863,
+            0.004897450276853375,
+            -0.011639512099716007,
+            0.01078364063968941,
+            -0.012090204620429874,
+            0.006362963336412867,
+            -0.0045802052444740525,
+            0.00045820132683773633
+          ],
+          "leading_edge_weight": 0.0,
+          "TE_thickness": 0.0018171019072032394
+        },
+        {
+          "profile_sha256": "3ba41841acd7eb331feb65ca37a794367de10a74f0fdb53f41098dbd1547a88c",
+          "zero_tip": false,
+          "old_coordinate_normalizer_rotation_deg": 0.05164410261833751,
+          "upper_weights": [
+            0.007201034066367873,
+            -0.004897450276853385,
+            0.011639512099716046,
+            -0.010783640639689465,
+            0.012090204620429937,
+            -0.006362963336412906,
+            0.004580205244474071,
+            -0.00045820132683774555
+          ],
+          "lower_weights": [
+            -0.007201034066367873,
+            0.004897450276853385,
+            -0.011639512099716046,
+            0.010783640639689465,
+            -0.012090204620429937,
+            0.006362963336412906,
+            -0.004580205244474071,
+            0.00045820132683774555
+          ],
+          "leading_edge_weight": 0.0,
+          "TE_thickness": 0.001817101907203244
+        }
+      ]
+    },
+    "chain_merging": {
+      "original_strip_count": 6,
+      "merged_wing_count": 2,
+      "area_before_m2": 0.020564908937889745,
+      "area_after_m2": 0.020564909002448645,
+      "area_difference_m2": 6.455889989265273e-11,
+      "records": [
+        {
+          "parts": [
+            1,
+            0
+          ],
+          "planes": [
+            0
+          ],
+          "sections": 2,
+          "area_m2": 0.0015803787595371091
+        },
+        {
+          "parts": [
+            3,
+            2,
+            5,
+            4
+          ],
+          "planes": [
+            1,
+            2
+          ],
+          "sections": 4,
+          "area_m2": 0.018984530242911534
+        }
+      ]
+    }
+  },
+  "scope": "Exploratory unified rigid, still-air model; geometric branch continuation and aerodynamic accuracy remain uncalibrated; no official flight score.",
+  "artifacts_sha256": {
+    "geometry.json": "e038c6682acd0edc04a60c20d053f0c1e789258b9647c82ff905cd7e0da7d686",
+    "initial-state-audit.json": "b7142da4026a473bdf0662d56220d18f9b80a8ee888c457b89c5bf7f16db3a00",
+    "input-receipt.json": "611e746b4bf01f03f8efee1c3bb7d6c392d1dca6d8836983d6c6964bed6baee5",
+    "native-driver-result.json": "c8dee5bae47b0eb7f5d381856711059f6e7dfd96927aa88e3c0b538463962e59",
+    "paper_geometry.npz": "0c35915cfdf23aeba31e3a98be3e776c4593566071d09c70ceaf6b0e14157329",
+    "run.log": "c8dee5bae47b0eb7f5d381856711059f6e7dfd96927aa88e3c0b538463962e59",
+    "submitted-design.json": "2b6d533aae2c9d7f6ef08c1a7239cf8135c4a20302266929238f047d28313223",
+    "trajectory.csv": "2ef0714c79451ea0c0e47e0775d8a5e3b48c80f3a18bf131cd852586acf55390"
+  }
+}
